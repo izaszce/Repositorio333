@@ -1,4 +1,8 @@
 Valor
 Pacari
 KIT - KAT
+<<<<<<< HEAD
 Manicho
+=======
+Huesitos
+>>>>>>> 09be7667b0886c17c0a0b332907a61f1dc2313a3
